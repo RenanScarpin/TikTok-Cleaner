@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "TikTok Cleaner",
+  "version": "1.0",
+  "description": "Automatically removes an unwanted TikTok modal.",
+  "content_scripts": [
+    {
+      "matches": ["https://*.tiktok.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
