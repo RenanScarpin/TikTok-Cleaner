@@ -1,4 +1,4 @@
-const selector = "div.css-1r8oxhk-5b89d02d--DivModalContainer.e1mtsrs50";
+const selector = 'div[class*="--DivModalContainer"]';
 
 function removeModal(root) {
     if (root.nodeType !== Node.ELEMENT_NODE) return;
